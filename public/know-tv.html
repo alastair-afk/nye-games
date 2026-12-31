@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Family Mind Readers · Big screen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="tv know" data-phase="loading">
+<canvas id="sky"></canvas>
+
+<div id="stage">
+  <header id="top">
+    <div class="team t0" id="team0"><div class="tname"></div><div class="tscore">0</div></div>
+    <div class="mid">
+      <div id="roundlabel"></div>
+      <div id="qlabel"></div>
+    </div>
+    <div class="team t1" id="team1"><div class="tname"></div><div class="tscore">0</div></div>
+  </header>
+
+  <section class="screen" id="s-lobby">
+    <div class="kicker">New Year's Eve</div>
+    <h1 class="logo">Family<br>Mind Readers</h1>
+    <p class="tagline">How well do you really know each other?</p>
+    <div class="joins">
+      <div class="join t0" id="join0">
+        <div class="jname"></div>
+        <img alt="Join code for family one">
+        <div class="jstate"></div>
+        <div class="jfam"></div>
+      </div>
+      <div class="jhow">
+        <b>One phone or iPad per family. Point its camera at your square, then press Start on it</b>
+        <span id="joinurl"></span>
+      </div>
+      <div class="join t1" id="join1">
+        <div class="jname"></div>
+        <img alt="Join code for family two">
+        <div class="jstate"></div>
+        <div class="jfam"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="s-intro">
+    <div class="kicker" id="introKicker"></div>
+    <h2 id="introTitle"></h2>
+    <p id="introHint"></p>
+  </section>
+
+  <section class="screen" id="s-q">
+    <div id="question"></div>
+    <div id="kopts"></div>
+    <div id="duo">
+      <div class="kfam t0" id="fam0">
+        <div class="khd"><b></b><span></span></div>
+        <div class="kcards">
+          <div class="kcard"><small></small><div class="kval"></div></div>
+          <div class="kcard"><small></small><div class="kval"></div></div>
+        </div>
+        <div class="kres"></div>
+      </div>
+      <div class="kfam t1" id="fam1">
+        <div class="khd"><b></b><span></span></div>
+        <div class="kcards">
+          <div class="kcard"><small></small><div class="kval"></div></div>
+          <div class="kcard"><small></small><div class="kval"></div></div>
+        </div>
+        <div class="kres"></div>
+      </div>
+    </div>
+    <div id="kstatus"></div>
+  </section>
+
+  <section class="screen" id="s-over">
+    <div class="kicker">Final scores</div>
+    <h2 id="overTitle"></h2>
+    <div id="overScores"></div>
+    <p id="overHint"></p>
+  </section>
+</div>
+
+<div id="soundchip">Click anywhere to switch the sound on</div>
+<div id="conn">Reconnecting…</div>
+
+<nav id="controls">
+  <button class="primary" id="btnNext"></button>
+  <button id="btnForce">Stop waiting, reveal now</button>
+  <button id="btnSkip">Swap question</button>
+  <button id="btnFlip0"></button>
+  <button id="btnFlip1"></button>
+  <button id="btnNew">New game</button>
+  <span class="sep"></span>
+  <label id="lblPer">Questions a round
+    <select id="setPer"><option>3</option><option>4</option><option>5</option><option>6</option></select>
+  </label>
+  <label><input type="checkbox" id="setAuto"> Runs itself</label>
+  <button id="btnFull">Full screen</button>
+  <a class="other" href="/">All games</a>
+</nav>
+
+<script src="/common.js"></script>
+<script src="/sky.js"></script>
+<script src="/know-tv.js"></script>
+</body>
+</html>

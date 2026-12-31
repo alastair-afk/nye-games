@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Closest Call · Big screen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="tv kit guesstv" data-phase="loading">
+<canvas id="sky"></canvas>
+
+<div id="stage">
+  <header id="top">
+    <div class="team t0" id="team0"><div class="tname"></div><div class="tscore">0</div></div>
+    <div class="mid">
+      <div id="roundlabel"></div>
+      <div id="qlabel"></div>
+    </div>
+    <div class="team t1" id="team1"><div class="tname"></div><div class="tscore">0</div></div>
+  </header>
+
+  <section class="screen" id="s-lobby">
+    <div class="kicker">New Year's Eve</div>
+    <h1 class="logo">Closest<br>Call</h1>
+    <p class="tagline">Higher or lower? Guess the number. Closest wins.</p>
+    <div class="joins">
+      <div class="join t0" id="join0"><div class="jname"></div><img alt="Join code for family one"><div class="jstate"></div></div>
+      <div class="jhow"><b>One phone or iPad per family. Point its camera at your square, then press Start on it</b><span id="joinurl"></span></div>
+      <div class="join t1" id="join1"><div class="jname"></div><img alt="Join code for family two"><div class="jstate"></div></div>
+    </div>
+  </section>
+
+
+  <section class="screen" id="s-go">
+    <div id="arena"></div>
+    <div id="kstatus"></div>
+  </section>
+
+  <section class="screen" id="s-over">
+    <div class="kicker">Final scores</div>
+    <h2 id="overTitle"></h2>
+    <div id="overScores"></div>
+    <p id="overHint"></p>
+  </section>
+</div>
+
+<div id="soundchip">Click anywhere to switch the sound on</div>
+<div id="conn">Reconnecting…</div>
+
+<nav id="controls">
+  <button class="primary" id="btnNext"></button>
+  <button id="btnNew">New game</button>
+  <span class="sep"></span>
+  <button id="btnFull">Full screen</button>
+  <a class="other" href="/">All games</a>
+</nav>
+
+<script src="/common.js"></script>
+<script src="/sky.js"></script>
+<script src="/tvkit.js"></script>
+<script src="/guess-tv.js"></script>
+</body>
+</html>

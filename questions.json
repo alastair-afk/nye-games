@@ -1,0 +1,641 @@
+{
+  "_note": "Each answer is [what shows on the board, points, other words that also count]. Questions with a \"src\" are scored from that real published poll; the rest are estimated, not surveyed.",
+  "rounds": [
+    { "q": "Name something people do when the clock strikes midnight on New Year's Eve.", "a": [
+      ["Kiss someone", 32, "kiss, snog, smooch, peck"],
+      ["Sing Auld Lang Syne", 22, "sing, singing, auld lang syne, old lang syne, song, link arms, cross arms"],
+      ["Cheer and shout", 16, "cheer, shout, happy new year, scream, yell, whoop, celebrate"],
+      ["Raise a toast", 12, "toast, drink, champagne, bubbly, fizz, prosecco, raise a glass, clink glasses"],
+      ["Hug", 9, "hug, cuddle, embrace"],
+      ["Watch the fireworks", 6, "firework, watch tv, big ben, bongs, countdown"],
+      ["Set off party poppers", 3, "popper, party popper, streamer"]
+    ]},
+    { "q": "Name a New Year's resolution people make.", "src": "YouGov poll of 2,089 British adults, December 2026", "a": [
+      ["Exercise more", 24, "exercise, gym, get fit, fit, fitter, fitness, run, running, work out, workout, jog, jogging, sport"],
+      ["Get healthier and eat better", 20, "healthy, healthier, eat healthy, eat better, eat well, less sugar, less chocolate, no chocolate, vegetables, veg, fruit, junk food, health"],
+      ["Lose weight", 17, "lose weight, weight, diet, slim, slimming, eat less"],
+      ["Take up a hobby or new skill", 10, "hobby, skill, new skill, learn, language, instrument, read more, reading, learn something"],
+      ["Save money", 8, "save, saving, money, spend less, budget"],
+      ["More time with family and friends", 5, "family, friend, time with family, see friends, kids, children"],
+      ["Quit smoking or vaping", 4, "smoking, smoke, vape, vaping, cigarette, cigs"],
+      ["Drink less", 3, "drink less, drink, drinking, alcohol, booze, dry january, beer, wine"]
+    ]},
+    { "q": "Name something you'd find at a New Year's Eve party.", "a": [
+      ["Drinks", 28, "drink, champagne, fizz, prosecco, bubbly, alcohol, booze, wine, beer, cocktail, punch"],
+      ["Music", 18, "music, dj, song, speaker, playlist, disco, dancing, dance, karaoke"],
+      ["Party poppers", 14, "popper, party popper, streamer, confetti"],
+      ["Balloons", 12, "balloon"],
+      ["Food", 11, "food, buffet, snack, nibble, crisp, sausage roll, pizza, cake"],
+      ["Party hats", 7, "hat, party hat"],
+      ["Fireworks and sparklers", 6, "firework, sparkler"],
+      ["Friends and family", 4, "friend, people, family, guest, mates"]
+    ]},
+    { "q": "Name a reason someone might still be awake at 3 in the morning.", "a": [
+      ["Can't sleep", 24, "cant sleep, insomnia, not tired, wide awake, worrying, worry, stress"],
+      ["Baby or kids awake", 20, "baby, kid, child, children, toddler, feeding, teething"],
+      ["At a party", 16, "party, night out, clubbing, club, out, pub, celebrating, new year"],
+      ["On their phone", 13, "phone, scroll, scrolling, social media, tiktok, instagram, texting"],
+      ["Watching TV", 10, "tv, telly, netflix, film, movie, watching, binge, box set, series"],
+      ["Working nights", 8, "work, working, night shift, shift, job"],
+      ["Gaming", 5, "game, gaming, xbox, playstation, fortnite, video game, computer"],
+      ["Someone's snoring", 4, "snore, snoring, noise, noisy"]
+    ]},
+    { "q": "Name a place where a grown-up nods off.", "a": [
+      ["On the sofa", 36, "sofa, couch, settee"],
+      ["In an armchair", 16, "armchair, chair, recliner"],
+      ["In front of the TV", 14, "tv, telly, television"],
+      ["In the car", 9, "car, passenger seat"],
+      ["At the cinema", 7, "cinema, movie, movies, film, theatre, theater, pictures"],
+      ["On the train", 7, "train, bus, tube, plane, aeroplane, flight"],
+      ["On the beach", 6, "beach, sun lounger, lounger, sunbed, garden, deckchair, holiday, pool"],
+      ["In bed", 5, "bed, bedroom"]
+    ]},
+    { "q": "Name something people are always losing around the house.", "src": "OnePoll survey of 2,000 UK adults for Samsung, 2020", "a": [
+      ["Phone", 21, "phone, mobile, iphone, smartphone"],
+      ["TV remote", 16, "remote, tv remote, remote control, control, zapper, doofer, controller"],
+      ["Keys", 16, "key, car key, house key"],
+      ["Glasses", 15, "glass, glasses, spec, specs, sunglasses, reading glasses"],
+      ["Pens", 12, "pen, pencil, biro"],
+      ["Headphones", 7, "headphone, earbuds, earphones, airpods, ear buds"],
+      ["Wallet or purse", 7, "wallet, purse, bank card, card, money"],
+      ["Phone charger", 6, "charger, charging cable, cable, lead"]
+    ]},
+    { "q": "Name a food that's always left over after Christmas.", "a": [
+      ["Turkey", 33, "turkey"],
+      ["Sprouts", 16, "sprout, brussel, brussels"],
+      ["Christmas pudding", 13, "pudding, christmas pud, xmas pud, pud, xmas pudding"],
+      ["Cheese", 11, "cheese, cheeseboard, cheese board, stilton, brie"],
+      ["Chocolates", 10, "chocolate, choc, chocs, sweets, selection box, tin of chocolates"],
+      ["Christmas cake", 7, "cake, fruit cake, christmas cake, xmas cake"],
+      ["Mince pies", 6, "mince pie, mince"],
+      ["Nuts", 4, "nut, walnut, brazil, brazil nut"]
+    ]},
+    { "q": "Name something people shout at the telly.", "a": [
+      ["“GOAL!” (the football)", 30, "goal, football, ref, referee, offside, come on, shoot, penalty, sport, match, foul"],
+      ["The answer to a quiz", 24, "answer, quiz, quiz answer, the answers"],
+      ["“Rubbish!”", 12, "rubbish, nonsense, load of rubbish, garbage, boo"],
+      ["“Don't do it!”", 11, "dont do it, behind you, dont go in there, dont, look out, watch out, run"],
+      ["A rude word", 10, "swear, swearing, rude word, bad word, swear word, rude"],
+      ["“You idiot!”", 8, "idiot, stupid, fool, muppet, plonker, wally"],
+      ["“Turn it over!”", 5, "turn it over, turn it off, turn over, turn off, change channel, channel, boring"]
+    ]},
+    { "q": "Name an excuse for being late.", "a": [
+      ["Traffic", 34, "traffic, jam, roadworks, road closed, accident, m25"],
+      ["Overslept", 22, "overslept, oversleep, slept in, alarm, sleep, slept, woke up late, lie in"],
+      ["Train or bus was late", 14, "train, bus, tube, delayed, delay, public transport, cancelled"],
+      ["Car trouble", 9, "car, broke down, breakdown, broken down, flat tyre, puncture, wouldnt start, wont start, petrol"],
+      ["The kids", 8, "kid, child, children, school run, baby"],
+      ["Couldn't find my keys", 7, "key, lost keys, lost my keys, couldnt find"],
+      ["Got lost", 6, "lost, sat nav, satnav, wrong turn, directions, wrong way"]
+    ]},
+    { "q": "Name something people do to stay awake.", "a": [
+      ["Drink coffee", 38, "coffee, caffeine, espresso, latte"],
+      ["Energy drink", 14, "energy drink, red bull, fizzy drink, coke, cola, pepsi"],
+      ["Splash water on your face", 12, "water, splash, cold shower, shower, wash face, wash"],
+      ["Get some fresh air", 10, "fresh air, walk, open window, window, outside, air"],
+      ["Drink tea", 8, "tea, cuppa"],
+      ["Pinch or slap yourself", 7, "pinch, slap, hit yourself"],
+      ["Play loud music", 6, "music, sing, singing, radio, loud music"],
+      ["Eat something sugary", 5, "sugar, sweet, sweets, chocolate, snack, eat, food"]
+    ]},
+    { "q": "Name something people do on New Year's Day.", "a": [
+      ["Have a lie-in", 27, "lie in, sleep, sleep in, stay in bed, bed, nap, lay in, lie, lazy"],
+      ["Nurse a sore head", 20, "hangover, hungover, sore head, headache, feel ill, recover, paracetamol"],
+      ["Go for a walk", 17, "walk, stroll, hike, dog walk, fresh air"],
+      ["Watch TV", 12, "tv, telly, film, movie, netflix, watch"],
+      ["Eat a big dinner", 10, "roast, dinner, eat, lunch, fry up, breakfast, food, leftovers"],
+      ["Take the decorations down", 8, "decoration, tree, take down, tidy, clean, clear up, tidy up"],
+      ["Start a resolution", 4, "resolution, gym, diet, run, exercise"],
+      ["Go for a chilly swim", 2, "swim, dip, sea"]
+    ]},
+    { "q": "Name a city famous for its New Year's Eve fireworks.", "a": [
+      ["London", 38, "london, thames, big ben, london eye, embankment, trafalgar square"],
+      ["Sydney", 20, "sydney, sidney, harbour bridge, australia, opera house"],
+      ["New York", 18, "new york, times square, nyc, america"],
+      ["Edinburgh", 12, "edinburgh, hogmanay, scotland"],
+      ["Paris", 6, "paris, eiffel tower, france"],
+      ["Dubai", 4, "dubai, burj khalifa"],
+      ["Las Vegas", 2, "vegas, las vegas"]
+    ]},
+    { "q": "Name something that goes “pop”.", "a": [
+      ["Champagne cork", 30, "champagne, cork, prosecco, fizz, bottle, bubbly"],
+      ["Balloon", 26, "balloon"],
+      ["Popcorn", 16, "popcorn, corn"],
+      ["Party popper", 10, "popper, party popper"],
+      ["Bubbles", 8, "bubble, bubble wrap, bubblegum, bubble gum, gum"],
+      ["A weasel", 6, "weasel, pop goes the weasel"],
+      ["Toaster", 4, "toaster, toast"]
+    ]},
+    { "q": "Name something you'd hate to run out of at a party.", "a": [
+      ["Drinks", 38, "drink, alcohol, booze, beer, wine, prosecco, champagne, gin, fizz"],
+      ["Food", 22, "food, snack, crisp, nibble, pizza, buffet"],
+      ["Ice", 12, "ice"],
+      ["Toilet roll", 10, "toilet roll, loo roll, toilet paper, loo paper, bog roll, toilet tissue"],
+      ["Music", 8, "music, song, playlist, tunes"],
+      ["Glasses and cups", 6, "glass, cup, plate, cups"],
+      ["Mixers", 4, "mixer, tonic, lemonade, coke, cola"]
+    ]},
+    { "q": "Name something kids say on a long car journey.", "a": [
+      ["“Are we nearly there yet?”", 44, "are we there yet, nearly there, there yet, how long, how much longer, how far, are we nearly there"],
+      ["“I need the toilet”", 20, "toilet, wee, loo, need a wee, bathroom, need the loo"],
+      ["“I'm hungry”", 12, "hungry, snack, food, starving, thirsty, drink"],
+      ["“I'm bored”", 10, "bored, boring"],
+      ["“I feel sick”", 8, "sick, feel sick, car sick, ill, poorly"],
+      ["“They're annoying me!”", 6, "annoying me, annoying, touching me, hit me, stop it, on my side, started it, leave me alone"]
+    ]},
+    { "q": "Name something parents say every single morning.", "a": [
+      ["“Get up!”", 28, "get up, wake up, time to get up, out of bed, rise and shine"],
+      ["“Hurry up, we're late!”", 24, "hurry up, hurry, late, come on, were late, quick, quickly"],
+      ["“Brush your teeth”", 16, "teeth, brush teeth, tooth, clean your teeth"],
+      ["“Have you got your bag?”", 12, "bag, shoe, shoes, coat, have you got, put your shoes on, lunch, pe kit, homework"],
+      ["“Eat your breakfast”", 10, "breakfast, eat, cereal, toast"],
+      ["“Get dressed”", 6, "get dressed, dressed, clothes, uniform"],
+      ["“Good morning”", 4, "good morning, morning"]
+    ]},
+    { "q": "Name a board game that causes family arguments.", "a": [
+      ["Monopoly", 50, "monopoly, monopoli"],
+      ["Scrabble", 14, "scrabble"],
+      ["Cluedo", 9, "cluedo, clue"],
+      ["Pictionary", 8, "pictionary"],
+      ["Trivial Pursuit", 7, "trivial pursuit, trivial, trivia"],
+      ["Chess", 6, "chess, draughts"],
+      ["Snakes and Ladders", 4, "snakes and ladders, snake, ladders"],
+      ["Frustration", 2, "frustration"]
+    ]},
+    { "q": "Name something you'd never want to hear your pilot say.", "a": [
+      ["“Oops!”", 26, "oops, uh oh, whoops, oh no, oh dear"],
+      ["“We're out of fuel”", 20, "fuel, petrol, out of fuel, no fuel, running out, empty"],
+      ["“It's my first day”", 18, "first day, first flight, first time, first, learner, never done this, new, training"],
+      ["“We're going to crash”", 14, "crash, going down, brace, mayday, emergency, were going down"],
+      ["“I'm lost”", 9, "lost, where are we, wrong way, map"],
+      ["“I've had a few drinks”", 7, "drunk, drink, drinks, beer, tipsy, had a few"],
+      ["“What does this button do?”", 6, "button, what does this do, how do, manual, instructions"]
+    ]},
+    { "q": "Apart from cheese, name a pizza topping people like.", "src": "YouGov poll of British adults, 2017 (share who like each topping)", "a": [
+      ["Mushrooms", 14, "mushroom"],
+      ["Onion", 13, "onion, red onion"],
+      ["Ham", 13, "ham"],
+      ["Peppers", 13, "pepper, chilli, jalapeno"],
+      ["Chicken", 12, "chicken"],
+      ["Pepperoni", 12, "pepperoni, salami"],
+      ["Pineapple", 11, "pineapple"],
+      ["Tomato", 11, "tomato, tomato sauce, sauce"]
+    ]},
+    { "q": "Name something a dog does that a person would get arrested for.", "a": [
+      ["Wee on a lamp post", 36, "wee, pee, toilet, lamp post, lamppost, urinate, piddle, tree, widdle"],
+      ["Poo on the pavement", 20, "poo, poop, mess, number two, pavement"],
+      ["Bite someone", 14, "bite, biting, bit, nip"],
+      ["Sniff strangers", 10, "sniff, sniffing, smell, bottom, bum"],
+      ["Steal food", 8, "steal, stealing, nick, food, sausage, rob"],
+      ["Run around with no clothes on", 7, "naked, no clothes, nude, nothing on"],
+      ["Bark at people", 5, "bark, barking, chase, postman, growl, jump up"]
+    ]},
+    { "q": "Name something that makes you think of Scotland.", "a": [
+      ["Kilts and tartan", 24, "kilt, tartan"],
+      ["Bagpipes", 20, "bagpipe, pipes, piper"],
+      ["Whisky", 16, "whisky, whiskey, scotch"],
+      ["Haggis", 14, "haggis"],
+      ["Loch Ness Monster", 11, "loch ness, nessie, monster, loch"],
+      ["The weather", 6, "rain, cold, weather, snow, midges, wet"],
+      ["Irn-Bru", 5, "irn bru, iron bru, irn"],
+      ["Hogmanay", 4, "hogmanay, new year"]
+    ]},
+    { "q": "Name something you might see in the sky at midnight tonight.", "a": [
+      ["Fireworks", 46, "firework"],
+      ["Stars", 22, "star"],
+      ["The moon", 16, "moon"],
+      ["Clouds", 6, "cloud, rain, fog"],
+      ["A plane", 5, "plane, aeroplane, airplane, aircraft, helicopter, jet"],
+      ["Lanterns", 3, "lantern, chinese lantern, drone, drones"],
+      ["A very late Santa", 2, "santa, father christmas, sleigh, reindeer, rudolph"]
+    ]},
+    { "q": "Name something people pretend to like at Christmas.", "a": [
+      ["A rubbish present", 30, "present, gift, jumper, socks, pants, pyjamas"],
+      ["Sprouts", 22, "sprout, brussel, brussels"],
+      ["The relatives", 16, "relative, relatives, in laws, family, mother in law, aunt, uncle, cousin, nan, visitors, guests"],
+      ["Christmas pudding", 10, "pudding, pud, christmas cake, cake, mince pie, mince pies"],
+      ["Cracker jokes", 8, "joke, cracker, jokes"],
+      ["Party games", 6, "charade, charades, game, games, board game, monopoly"],
+      ["Christmas telly", 4, "tv, telly, film, kings speech, speech, queens speech"],
+      ["Turkey", 4, "turkey"]
+    ]},
+    { "q": "Name something people do when they can't think of an answer.", "a": [
+      ["Guess", 30, "guess, have a guess, random"],
+      ["Panic", 18, "panic, freak out, sweat, cry"],
+      ["Say “pass”", 16, "pass, skip, give up, next"],
+      ["Ask someone", 12, "ask, phone a friend, ask a friend, friend, help, whisper, cheat, copy"],
+      ["Say “ummm”", 10, "um, umm, ummm, er, erm, stall, hesitate, stutter"],
+      ["Make something up", 8, "make it up, make something up, make up, lie, blag, bluff, invent"],
+      ["Google it", 6, "google, look it up, search, phone, internet"]
+    ]},
+    { "q": "Name something people do as soon as they get home.", "a": [
+      ["Take their shoes off", 30, "shoe, shoes off, kick off shoes, take off shoes"],
+      ["Put the kettle on", 22, "kettle, tea, cuppa, coffee, cup of tea, drink"],
+      ["Get changed", 14, "changed, pyjamas, pjs, comfies, joggers, slippers, clothes, coat off, coat"],
+      ["Flop on the sofa", 12, "sit, sofa, sit down, collapse, couch, relax, flop"],
+      ["Go to the toilet", 9, "toilet, loo, wee"],
+      ["Turn the TV on", 7, "tv, telly, television"],
+      ["Raid the fridge", 6, "fridge, eat, food, snack"]
+    ]},
+    { "q": "Name something you'd find in the kitchen drawer full of junk.", "a": [
+      ["Batteries", 26, "battery"],
+      ["Takeaway menus", 20, "menu, takeaway menu, leaflet"],
+      ["Elastic bands", 14, "elastic band, rubber band, band"],
+      ["Old keys", 11, "key"],
+      ["Pens that don't work", 10, "pen, pencil, biro"],
+      ["Sellotape", 8, "sellotape, tape, sticky tape"],
+      ["Scissors", 6, "scissor"],
+      ["Old phone chargers", 5, "charger, cable, lead, wire"]
+    ]},
+    { "q": "Name something people do while waiting for a bus.", "a": [
+      ["Look at their phone", 40, "phone, scroll, text, mobile"],
+      ["Check the timetable", 18, "timetable, time, watch, check the time, clock"],
+      ["Chat", 12, "chat, talk, natter"],
+      ["Listen to music", 10, "music, headphones, earphones, podcast"],
+      ["Moan", 8, "moan, complain, tut, sigh, grumble"],
+      ["Pace up and down", 6, "pace, walk, fidget"],
+      ["Stare down the road", 6, "stare, look, look down the road"]
+    ]},
+    { "q": "Name something that gets handed down in a family.", "a": [
+      ["Clothes", 28, "clothes, clothing, hand me downs, shoes, uniform"],
+      ["Jewellery", 24, "jewellery, jewelry, ring, necklace, watch, wedding ring"],
+      ["Recipes", 14, "recipe"],
+      ["Furniture", 10, "furniture, table, chair, clock"],
+      ["Money", 8, "money, inheritance, house"],
+      ["A name", 6, "name, surname, nickname"],
+      ["Toys", 6, "toy, teddy, bike"],
+      ["Photos", 4, "photo, photograph, album, picture"]
+    ]},
+    { "q": "Name a job a child dreams of doing.", "src": "YouGov poll of 1,306 UK children for GOSH Charity, 2024 (some answers estimated)", "a": [
+      ["Footballer", 23, "footballer, football, football player, soccer"],
+      ["Gamer or YouTuber", 23, "youtuber, youtube, influencer, tiktok, streamer, gamer, gaming"],
+      ["Doctor or nurse", 17, "doctor, nurse"],
+      ["Vet", 9, "vet"],
+      ["Lawyer", 9, "lawyer, solicitor, barrister, judge"],
+      ["Teacher", 8, "teacher"],
+      ["Prime Minister", 5, "prime minister, pm, politician, president"],
+      ["Astronaut", 5, "astronaut, spaceman"]
+    ]},
+    { "q": "Name something you take to the beach.", "a": [
+      ["Towel", 30, "towel"],
+      ["Bucket and spade", 20, "bucket, spade"],
+      ["Sun cream", 16, "sun cream, suncream, sunscreen, sun lotion, lotion"],
+      ["Swimming costume", 10, "swimming costume, swimsuit, trunks, bikini, costume, swimwear, cossie"],
+      ["A picnic", 8, "picnic, food, sandwich, snack, drink"],
+      ["Windbreak", 6, "windbreak, umbrella, parasol, tent"],
+      ["Sunglasses", 5, "sunglass, shades"],
+      ["A ball", 5, "ball, football, frisbee, bat"]
+    ]},
+    { "q": "Name something that's impossible to do quietly.", "a": [
+      ["Open a bag of crisps", 28, "crisp, packet, sweet wrapper, wrapper, open crisps"],
+      ["Sneeze", 20, "sneeze"],
+      ["Creep down the stairs", 12, "stairs, creep, downstairs, sneak"],
+      ["Eat an apple", 10, "apple, eat, crunch, celery, carrot, toast"],
+      ["Hoover", 10, "hoover, vacuum"],
+      ["Cough", 8, "cough"],
+      ["Close a door", 6, "door, slam"],
+      ["Snore", 6, "snore, snoring"]
+    ]},
+    { "q": "Name a reason the dog is barking.", "a": [
+      ["Someone's at the door", 34, "doorbell, door, knock, visitor, bell"],
+      ["The postman", 20, "postman, post, delivery, parcel, mail"],
+      ["Another dog", 12, "dog, another dog, other dog"],
+      ["A cat or a squirrel", 10, "cat, squirrel, fox, bird"],
+      ["Wants a walk", 9, "walk, walkies"],
+      ["Hungry", 8, "hungry, food, dinner, treat"],
+      ["Wants to go out", 7, "out, garden, let out, toilet, wee"]
+    ]},
+    { "q": "Name something you'd find in a school bag.", "a": [
+      ["Pencil case", 28, "pencil case, pen, pencil"],
+      ["Books", 22, "book, homework, exercise book, reading book"],
+      ["Lunch box", 18, "lunch, lunchbox, packed lunch, sandwich"],
+      ["Water bottle", 12, "water, bottle, drink"],
+      ["PE kit", 8, "pe kit, kit, trainers, pe"],
+      ["An old banana", 6, "banana, fruit, apple, mouldy"],
+      ["Letters home", 6, "letter, note, newsletter"]
+    ]},
+    { "q": "Name something people forget to pack for a holiday.", "a": [
+      ["Toothbrush", 28, "toothbrush, toothpaste, tooth brush"],
+      ["Phone charger", 24, "charger, plug, adapter, adaptor, cable"],
+      ["Passport", 14, "passport"],
+      ["Underwear", 10, "underwear, pants, knickers, socks, boxers"],
+      ["Sun cream", 9, "sun cream, suncream, sunscreen, lotion"],
+      ["Swimwear", 6, "swimwear, swimming costume, trunks, bikini, swimsuit"],
+      ["Sunglasses", 5, "sunglass, glasses, shades"],
+      ["Medicine", 4, "medicine, tablets, pills, medication"]
+    ]},
+    { "q": "Name something you'd see at a football match.", "a": [
+      ["The ball", 24, "ball, football"],
+      ["The referee", 18, "referee, ref, linesman"],
+      ["Goals", 14, "goal, net, goalpost"],
+      ["Fans", 14, "fan, crowd, supporter, people"],
+      ["Players", 10, "player, footballer, team, goalkeeper, goalie"],
+      ["A red or yellow card", 8, "card, red card, yellow card"],
+      ["Pies", 6, "pie, burger, food, chips, hot dog"],
+      ["Scarves", 4, "scarf, scarves, flag, shirt, kit"]
+    ]},
+    { "q": "Name something that wakes you up in the night.", "a": [
+      ["Needing the toilet", 26, "toilet, wee, loo"],
+      ["Snoring", 18, "snore, snoring"],
+      ["A noise outside", 14, "noise, car, bang, alarm, siren, fox, car alarm"],
+      ["The kids", 12, "kid, child, children, baby, crying"],
+      ["A bad dream", 10, "dream, nightmare"],
+      ["A storm", 8, "thunder, storm, lightning, rain, wind, weather"],
+      ["Being too hot", 6, "hot, cold, heat"],
+      ["The dog or cat", 6, "dog, cat, pet"]
+    ]},
+    { "q": "Name something people rush out to buy on Christmas Eve.", "a": [
+      ["Wrapping paper", 22, "wrapping paper, paper, wrapping"],
+      ["Sellotape", 16, "sellotape, tape"],
+      ["Batteries", 16, "battery"],
+      ["A last present", 14, "present, gift, card, voucher, gift card, chocolates, flowers, perfume"],
+      ["Sprouts and veg", 10, "sprout, veg, vegetables, carrots, potatoes, food"],
+      ["Milk and bread", 10, "milk, bread"],
+      ["Gravy or cranberry sauce", 6, "cranberry, gravy, sauce, stuffing"],
+      ["Drink", 6, "drink, wine, beer, booze, alcohol"]
+    ]},
+    { "q": "Name another word people use for the toilet.", "a": [
+      ["Loo", 34, "loo"],
+      ["Bog", 16, "bog"],
+      ["Lav", 12, "lav, lavatory, lavvy"],
+      ["Bathroom", 12, "bathroom, restroom, washroom"],
+      ["WC", 8, "wc, water closet"],
+      ["The john", 6, "john"],
+      ["The throne", 6, "throne"],
+      ["Khazi", 4, "khazi, kazi, karzy"]
+    ]},
+    { "q": "Name something people do when the wifi goes down.", "a": [
+      ["Turn the router off and on", 34, "router, turn it off and on, restart, reset, reboot, switch off, unplug, off and on"],
+      ["Moan", 16, "moan, complain, shout, panic, cry, swear, scream"],
+      ["Use phone data", 14, "data, phone, 4g, 5g, hotspot, mobile data"],
+      ["Read a book", 10, "book, read"],
+      ["Talk to each other", 8, "talk, chat, conversation, speak"],
+      ["Watch normal telly", 8, "tv, telly, dvd"],
+      ["Play a board game", 6, "game, board game, cards"],
+      ["Go outside", 4, "outside, walk, go out, garden"]
+    ]},
+    { "q": "Name something that comes out at Christmas and goes back in the loft.", "a": [
+      ["The tree", 30, "tree, christmas tree"],
+      ["Baubles and decorations", 24, "bauble, decoration, tinsel, ornament"],
+      ["Lights", 18, "light, fairy lights"],
+      ["Christmas jumper", 8, "jumper, sweater"],
+      ["Stockings", 6, "stocking, sack, santa sack"],
+      ["Wreath", 5, "wreath"],
+      ["Nativity set", 5, "nativity, crib"],
+      ["The fairy for the top", 4, "fairy, star, angel"]
+    ]}
+  ],
+  "final": [
+    { "q": "Name a drink people toast with.", "a": [
+      ["Champagne", 40, "champagne, bubbly, fizz, champers"],
+      ["Prosecco", 24, "prosecco, cava, sparkling wine"],
+      ["Wine", 12, "wine, red wine, white wine"],
+      ["Beer", 8, "beer, lager, ale, pint"],
+      ["Whisky", 6, "whisky, whiskey, scotch"],
+      ["Gin", 4, "gin, gin and tonic, g and t"],
+      ["Water or squash", 3, "water, squash, juice, orange juice, lemonade, pop"],
+      ["Tea", 2, "tea, coffee, cuppa"]
+    ]},
+    { "q": "Name a month with 31 days.", "a": [
+      ["January", 30, "january, jan"],
+      ["December", 26, "december, dec"],
+      ["July", 14, "july"],
+      ["August", 12, "august, aug"],
+      ["March", 8, "march, mar"],
+      ["October", 6, "october, oct"],
+      ["May", 4, "may"]
+    ]},
+    { "q": "Name a colour you see in fireworks.", "a": [
+      ["Red", 30, "red"],
+      ["Gold", 22, "gold, golden, yellow"],
+      ["Blue", 16, "blue"],
+      ["Green", 14, "green"],
+      ["White", 8, "white, silver"],
+      ["Purple", 6, "purple, violet"],
+      ["Pink", 3, "pink"],
+      ["Orange", 1, "orange"]
+    ]},
+    { "q": "Name something you wear on your head.", "a": [
+      ["Hat", 42, "hat, cap, beanie, bobble hat, woolly hat, party hat"],
+      ["Helmet", 14, "helmet"],
+      ["Headphones", 9, "headphone, headset, earphones"],
+      ["Crown", 8, "crown, tiara"],
+      ["Hairband", 7, "hairband, hair band, headband, head band, bow, hair clip, bobble"],
+      ["Glasses", 6, "glass, glasses, sunglasses, goggles"],
+      ["Hood", 5, "hood, hoodie"],
+      ["Wig", 4, "wig"],
+      ["Scarf", 3, "scarf, headscarf, bandana"]
+    ]},
+    { "q": "Name a party game.", "a": [
+      ["Charades", 30, "charade, charades"],
+      ["Musical chairs", 20, "musical chairs, chairs"],
+      ["Pass the parcel", 18, "pass the parcel, parcel"],
+      ["Musical statues", 9, "musical statues, statues, musical bumps, bumps"],
+      ["Pin the tail on the donkey", 7, "pin the tail, donkey, tail"],
+      ["Twister", 6, "twister"],
+      ["Hide and seek", 4, "hide and seek, hide"],
+      ["Limbo", 3, "limbo"],
+      ["Bingo", 2, "bingo"],
+      ["Karaoke", 1, "karaoke"]
+    ]},
+    { "q": "Name something you eat at the cinema.", "a": [
+      ["Popcorn", 52, "popcorn, pop corn"],
+      ["Sweets", 15, "sweet, sweets, pick and mix, pick n mix, pic n mix, haribo, candy"],
+      ["Hot dog", 10, "hot dog, hotdog"],
+      ["Nachos", 9, "nacho, nachos"],
+      ["Ice cream", 7, "ice cream, icecream"],
+      ["Chocolate", 5, "chocolate, choc"],
+      ["Crisps", 2, "crisp, crisps"]
+    ]},
+    { "q": "Name an animal you'd see on a farm.", "a": [
+      ["Cow", 34, "cow, cattle, bull, calf"],
+      ["Pig", 22, "pig, piglet"],
+      ["Sheep", 18, "sheep, lamb"],
+      ["Chicken", 12, "chicken, hen, cockerel, rooster"],
+      ["Horse", 8, "horse, pony, donkey"],
+      ["Goat", 3, "goat"],
+      ["Duck", 2, "duck, goose"],
+      ["Dog", 1, "dog, sheepdog"]
+    ]},
+    { "q": "Name something you blow up with air.", "a": [
+      ["Balloon", 50, "balloon"],
+      ["Tyre", 16, "tyre, tire, bike tyre, wheel"],
+      ["Airbed", 12, "airbed, air bed, lilo, mattress, inflatable bed"],
+      ["Football", 9, "football, ball, beach ball"],
+      ["Paddling pool", 6, "paddling pool, pool"],
+      ["Bouncy castle", 4, "bouncy castle, castle"],
+      ["Armbands", 3, "armband, arm bands, rubber ring, ring, float"]
+    ]},
+    { "q": "Name the best day of the week.", "src": "YouGov poll of British adults, 2016, scaled up (Wednesday and Thursday estimated)", "a": [
+      ["Saturday", 50, "saturday, sat"],
+      ["Friday", 24, "friday, fri"],
+      ["Sunday", 12, "sunday, sun"],
+      ["Thursday", 5, "thursday, thurs"],
+      ["Monday", 4, "monday, mon"],
+      ["Wednesday", 3, "wednesday, wed"],
+      ["Tuesday", 2, "tuesday, tues"]
+    ]},
+    { "q": "Name something you find inside a Christmas cracker.", "a": [
+      ["Joke", 34, "joke"],
+      ["Paper hat", 30, "hat, paper hat, crown, paper crown"],
+      ["Toy", 14, "toy, gift, present, prize, plastic"],
+      ["Snap", 6, "snap, bang, banger"],
+      ["Nail clippers", 5, "nail clipper, clipper, clippers"],
+      ["Tiny screwdrivers", 4, "screwdriver"],
+      ["Playing cards", 3, "card, cards"],
+      ["Fortune fish", 2, "fish, fortune fish"],
+      ["Keyring", 2, "keyring, key ring"]
+    ]},
+    { "q": "Name a flavour of crisps.", "src": "YouGov poll of British adults, 2014 (top four; the rest estimated)", "a": [
+      ["Cheese and onion", 31, "cheese onion, cheese"],
+      ["Ready salted", 28, "salted, plain, salt"],
+      ["Salt and vinegar", 23, "salt vinegar, vinegar"],
+      ["Prawn cocktail", 11, "prawn"],
+      ["Smoky bacon", 2, "bacon"],
+      ["Roast chicken", 2, "chicken"],
+      ["Beef", 1, "beef, roast beef, steak"],
+      ["Pickled onion", 1, "pickled"]
+    ]},
+    { "q": "Name something that melts.", "a": [
+      ["Ice", 28, "ice, ice cube"],
+      ["Ice cream", 22, "ice cream, icecream, ice lolly, lolly"],
+      ["Chocolate", 20, "chocolate, choc"],
+      ["Snow", 14, "snow, snowman"],
+      ["Butter", 8, "butter"],
+      ["Cheese", 5, "cheese"],
+      ["Candle", 3, "candle, wax"]
+    ]},
+    { "q": "Name a planet.", "a": [
+      ["Mars", 30, "mars"],
+      ["Earth", 22, "earth"],
+      ["Jupiter", 16, "jupiter"],
+      ["Saturn", 12, "saturn"],
+      ["Venus", 8, "venus"],
+      ["Pluto", 5, "pluto"],
+      ["Mercury", 4, "mercury"],
+      ["Neptune", 2, "neptune"],
+      ["Uranus", 1, "uranus"]
+    ]},
+    { "q": "Name a fruit in the fruit bowl.", "a": [
+      ["Apple", 34, "apple"],
+      ["Banana", 32, "banana"],
+      ["Orange", 16, "orange, satsuma, clementine, tangerine"],
+      ["Grapes", 8, "grape"],
+      ["Pear", 5, "pear"],
+      ["Kiwi", 3, "kiwi"],
+      ["Lemon", 2, "lemon, lime"]
+    ]},
+    { "q": "Name something you do just before bed.", "a": [
+      ["Brush your teeth", 44, "teeth, brush teeth, tooth, toothbrush"],
+      ["Put pyjamas on", 12, "pyjama, pyjamas, pjs, pajamas, get changed, get undressed, undress"],
+      ["Read", 10, "read, book, reading"],
+      ["Have a wash", 10, "wash, shower, bath, wash face"],
+      ["Check your phone", 8, "phone, scroll, tiktok"],
+      ["Go to the toilet", 6, "toilet, wee, loo"],
+      ["Watch TV", 5, "tv, telly"],
+      ["Lock the door", 3, "lock, lock up, door"],
+      ["Set an alarm", 2, "alarm"]
+    ]},
+    { "q": "Name something that comes in pairs.", "a": [
+      ["Socks", 34, "sock"],
+      ["Shoes", 26, "shoe, trainers, trainer, boots, slippers"],
+      ["Gloves", 12, "glove, mittens"],
+      ["Eyes", 8, "eye"],
+      ["Earrings", 6, "earring"],
+      ["Twins", 5, "twin"],
+      ["Trousers", 4, "trousers, pants, jeans, shorts"],
+      ["Hands and feet", 3, "hand, feet, foot, legs, arms"]
+    ]},
+    { "q": "Name something you spread on toast.", "src": "Waitrose poll of 2,000 UK adults, scaled (top two; the rest estimated)", "a": [
+      ["Butter", 45, "butter, marg, margarine"],
+      ["Marmalade", 24, "marmalade"],
+      ["Jam", 14, "jam, strawberry jam"],
+      ["Marmite", 9, "marmite"],
+      ["Peanut butter", 4, "peanut butter, peanut"],
+      ["Honey", 2, "honey"],
+      ["Chocolate spread", 2, "chocolate spread, chocolate, nutella"]
+    ]},
+    { "q": "Name a number between 1 and 10.", "a": [
+      ["Seven", 28, "7, seven"],
+      ["Three", 15, "3, three"],
+      ["Five", 13, "5, five"],
+      ["Eight", 10, "8, eight"],
+      ["Four", 8, "4, four"],
+      ["Six", 7, "6, six"],
+      ["Two", 6, "2, two"],
+      ["Nine", 5, "9, nine"],
+      ["Ten", 4, "10, ten"],
+      ["One", 4, "1, one"]
+    ]},
+    { "q": "Name something you'd find in a pencil case.", "a": [
+      ["Pencil", 34, "pencil"],
+      ["Pen", 26, "pen, biro"],
+      ["Rubber", 16, "rubber, eraser"],
+      ["Ruler", 10, "ruler"],
+      ["Sharpener", 8, "sharpener, pencil sharpener"],
+      ["Felt tips", 4, "felt tip, felt, marker, highlighter, crayon"],
+      ["Glue stick", 2, "glue, glue stick"]
+    ]},
+    { "q": "Name a sport played with a ball.", "a": [
+      ["Football", 44, "football, soccer, footy"],
+      ["Tennis", 14, "tennis"],
+      ["Rugby", 12, "rugby"],
+      ["Cricket", 10, "cricket"],
+      ["Golf", 8, "golf"],
+      ["Basketball", 6, "basketball"],
+      ["Netball", 3, "netball"],
+      ["Hockey", 2, "hockey"],
+      ["Snooker", 1, "snooker, pool"]
+    ]},
+    { "q": "Name a room in a house.", "a": [
+      ["Kitchen", 30, "kitchen"],
+      ["Living room", 24, "living room, lounge, sitting room, front room"],
+      ["Bedroom", 20, "bedroom"],
+      ["Bathroom", 16, "bathroom, toilet, loo"],
+      ["Dining room", 5, "dining room, dining"],
+      ["Hall", 3, "hall, hallway, landing"],
+      ["Garage", 2, "garage, utility, attic, loft, office"]
+    ]},
+    { "q": "Name something you put in a cup of tea.", "a": [
+      ["Milk", 46, "milk"],
+      ["Sugar", 28, "sugar, sweetener"],
+      ["Tea bag", 12, "tea bag, teabag, tea"],
+      ["Water", 8, "water, hot water"],
+      ["Lemon", 3, "lemon"],
+      ["Honey", 2, "honey"],
+      ["A biscuit", 1, "biscuit"]
+    ]},
+    { "q": "Name something people collect.", "a": [
+      ["Stamps", 30, "stamp"],
+      ["Coins", 20, "coin, money"],
+      ["Football stickers", 16, "sticker, card, football card, trading card"],
+      ["Shells", 8, "shell"],
+      ["Records", 7, "record, vinyl"],
+      ["Teddies and toys", 6, "teddy, toy, lego, doll, figure"],
+      ["Books and comics", 5, "book, comic"],
+      ["Fridge magnets", 4, "magnet"],
+      ["Mugs", 2, "mug"]
+    ]},
+    { "q": "Name a vegetable on the Christmas dinner plate.", "src": "YouGov Christmas dinner polls, scaled (cabbage estimated)", "a": [
+      ["Roast potatoes", 22, "potato, roast potato, roastie, spud"],
+      ["Carrots", 17, "carrot"],
+      ["Sprouts", 16, "sprout, brussel, brussels"],
+      ["Parsnips", 15, "parsnip"],
+      ["Broccoli", 11, "broccoli"],
+      ["Peas", 10, "pea"],
+      ["Cauliflower", 9, "cauliflower, cauliflower cheese"],
+      ["Cabbage", 2, "cabbage, red cabbage"]
+    ]},
+    { "q": "Name something with wheels.", "a": [
+      ["Car", 46, "car"],
+      ["Bike", 20, "bike, bicycle"],
+      ["Bus", 8, "bus"],
+      ["Skateboard", 6, "skateboard"],
+      ["Pram", 5, "pram, pushchair, buggy"],
+      ["Scooter", 5, "scooter"],
+      ["Lorry", 4, "lorry, truck, van"],
+      ["Suitcase", 3, "suitcase"],
+      ["Shopping trolley", 3, "trolley, shopping trolley"]
+    ]}
+  ]
+}

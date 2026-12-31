@@ -1,0 +1,69 @@
+{
+  "_note": "{name} becomes whoever is in the hot seat. 'mc' questions have four choices; 'open' questions are typed and judged by the other family.",
+  "parent": {
+    "mc": [
+      { "q": "What's {name}'s idea of a perfect night in?", "o": ["Film and popcorn", "Takeaway and telly", "A very early night", "Board games"] },
+      { "q": "If {name} found £100 today, what would happen to it?", "o": ["Spend it on themselves", "Treat the whole family", "Save it", "Lose it again"] },
+      { "q": "Which chore does {name} hate the most?", "o": ["Washing up", "Ironing", "Hoovering", "Cleaning the bathroom"] },
+      { "q": "What's {name}'s go-to hot drink?", "o": ["Tea", "Coffee", "Hot chocolate", "None of them"] },
+      { "q": "What would {name} grab first in a supermarket dash?", "o": ["Chocolate", "Crisps", "Cheese", "Something sensible"] },
+      { "q": "How does {name} sing in the car?", "o": ["Loud and proud", "Quiet humming", "All the wrong words", "Never sings"] },
+      { "q": "What's {name}'s dream holiday?", "o": ["Beach and a pool", "City sightseeing", "Snow and skiing", "Camping in the wild"] },
+      { "q": "What is {name} most scared of?", "o": ["Spiders", "Heights", "Scary films", "Nothing at all"] },
+      { "q": "Which animal is {name} most like first thing in the morning?", "o": ["Grumpy bear", "Bouncy puppy", "Sleepy sloth", "Busy bee"] },
+      { "q": "What would {name} order at the chippy?", "o": ["Fish and chips", "Sausage and chips", "A pie", "Just chips"] },
+      { "q": "What does {name} do first after waking up?", "o": ["Checks their phone", "Makes a drink", "Hits snooze", "Jumps straight up"] },
+      { "q": "What is {name} worst at?", "o": ["Cooking", "Dancing", "Singing", "Parking"] },
+      { "q": "How long does {name} take to get ready to go out?", "o": ["Five minutes", "Twenty minutes", "About an hour", "We're always waiting"] },
+      { "q": "What's {name}'s favourite kind of film?", "o": ["Comedy", "Action", "Scary", "Soppy"] },
+      { "q": "Which would {name} find hardest to give up for a month?", "o": ["Their phone", "Chocolate", "The telly", "Tea or coffee"] },
+      { "q": "Which of these does {name} say the most?", "o": ["“In a minute”", "“Because I said so”", "“Ask the other one”", "“Who left this here?”"] },
+      { "q": "What's {name}'s party trick?", "o": ["Dancing", "Telling jokes", "Karaoke", "Falling asleep"] },
+      { "q": "Where would {name} rather spend a Sunday?", "o": ["On the sofa", "Out for a walk", "In the garden", "At the shops"] },
+      { "q": "What is {name} like at board games?", "o": ["Super competitive", "Bends the rules", "Gets bored", "A good loser"] },
+      { "q": "Which season does {name} love most?", "o": ["Spring", "Summer", "Autumn", "Winter"] },
+      { "q": "What would {name} choose for pudding?", "o": ["Chocolate cake", "Ice cream", "Cheesecake", "No pudding"] },
+      { "q": "How would {name} cope on a desert island?", "o": ["Build a brilliant camp", "Catch all the fish", "Sunbathe and wait", "Panic"] },
+      { "q": "What does {name} do when a great song comes on?", "o": ["Dances", "Sings along", "Turns it right up", "Doesn't notice"] },
+      { "q": "What is {name} most likely to fall asleep in front of?", "o": ["A film", "The football", "The news", "Never falls asleep"] }
+    ],
+    "open": [
+      "What is {name}'s favourite food?",
+      "What is {name}'s most annoying habit?",
+      "What is {name}'s favourite song or band?",
+      "What is the one thing {name} is always losing?",
+      "What is {name}'s favourite TV programme?",
+      "What food does {name} really not like?",
+      "What is {name} best at?",
+      "Where is {name}'s favourite place in the world?"
+    ]
+  },
+  "child": {
+    "mc": [
+      { "q": "What's {name}'s favourite part of school?", "o": ["PE", "Maths", "Art", "Lunchtime"] },
+      { "q": "What would {name} have for tea every single night?", "o": ["Pizza", "Pasta", "Chicken nuggets", "Burgers"] },
+      { "q": "What does {name} want to be when they grow up?", "o": ["A footballer", "A YouTuber or gamer", "Something with animals", "No idea yet"] },
+      { "q": "What is {name} most likely to get told off for?", "o": ["A messy room", "Too much screen time", "Not listening", "Answering back"] },
+      { "q": "How does {name} get up on a school morning?", "o": ["Up like a rocket", "Five more minutes", "Needs dragging out", "Awake before everyone"] },
+      { "q": "What would {name} rather do on a Saturday?", "o": ["Play sport", "Play on a screen", "See friends", "Stay in pyjamas"] },
+      { "q": "What's {name}'s favourite ice cream?", "o": ["Chocolate", "Vanilla", "Strawberry", "Mint choc chip"] },
+      { "q": "What would {name} do with £20?", "o": ["Buy sweets", "Buy a game", "Buy clothes or kit", "Save it"] },
+      { "q": "What is {name} most scared of?", "o": ["Spiders", "The dark", "Heights", "Nothing"] },
+      { "q": "Which superpower would {name} choose?", "o": ["Flying", "Being invisible", "Super speed", "Reading minds"] },
+      { "q": "What is {name} best at?", "o": ["Sport", "Making people laugh", "Being kind", "Winning arguments"] },
+      { "q": "Which job does {name} dodge the most?", "o": ["Tidying their room", "Emptying the dishwasher", "Homework", "Having a shower"] },
+      { "q": "Which pet would {name} choose?", "o": ["A dog", "A cat", "Something scaly", "A pony"] },
+      { "q": "What is {name} like when they lose a game?", "o": ["A good sport", "Sulks", "Demands a rematch", "Says they weren't trying"] },
+      { "q": "What would {name} pick at the cinema?", "o": ["Popcorn", "Sweets", "A slushie", "A hot dog"] },
+      { "q": "Where would {name} most like to go on holiday?", "o": ["A theme park", "The beach", "The snow", "Stay at home"] }
+    ],
+    "open": [
+      "What is {name}'s favourite food?",
+      "Who is {name}'s best friend?",
+      "What is {name}'s favourite game?",
+      "What is {name}'s favourite thing to watch?",
+      "What food does {name} really not like?",
+      "What is {name}'s favourite song?"
+    ]
+  }
+}

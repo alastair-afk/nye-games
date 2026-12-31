@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NYE Games</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0e2c">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="home">
+<main>
+  <p class="kick">New Year's Eve</p>
+  <h1 class="logo small">Games<br>Night</h1>
+  <p class="wait">Pick a game, then say what this screen is for.</p>
+
+  <section class="gcard">
+    <h2>Midnight Showdown</h2>
+    <p class="wait">The survey game. Name the most popular answers.</p>
+    <a class="big go" href="/tv">The big screen (TV)</a>
+    <div class="pick">
+      <a class="big t0 n0" href="/play?team=0">Team one</a>
+      <a class="big t1 n1" href="/play?team=1">Team two</a>
+    </div>
+  </section>
+
+  <section class="gcard">
+    <h2>Family Mind Readers</h2>
+    <p class="wait">How well do you know Mum, Dad and the kids?</p>
+    <a class="big go" href="/know/tv">The big screen (TV)</a>
+    <div class="pick">
+      <a class="big t0 n0" href="/know/play?team=0">Team one</a>
+      <a class="big t1 n1" href="/know/play?team=1">Team two</a>
+    </div>
+  </section>
+
+  <section class="gcard">
+    <h2>Scribble Rush</h2>
+    <p class="wait">One draws on the phone, the family shout what it is.</p>
+    <a class="big go" href="/draw/tv">The big screen (TV)</a>
+    <div class="pick">
+      <a class="big t0 n0" href="/draw/play?team=0">Team one</a>
+      <a class="big t1 n1" href="/draw/play?team=1">Team two</a>
+    </div>
+  </section>
+
+  <section class="gcard">
+    <h2>Countdown Clash</h2>
+    <p class="wait">Tapping race, stop the clock, wait for green.</p>
+    <a class="big go" href="/dash/tv">The big screen (TV)</a>
+    <div class="pick">
+      <a class="big t0 n0" href="/dash/play?team=0">Team one</a>
+      <a class="big t1 n1" href="/dash/play?team=1">Team two</a>
+    </div>
+  </section>
+
+  <section class="gcard">
+    <h2>Closest Call</h2>
+    <p class="wait">Higher or lower? Guess the number, closest wins.</p>
+    <a class="big go" href="/guess/tv">The big screen (TV)</a>
+    <div class="pick">
+      <a class="big t0 n0" href="/guess/play?team=0">Team one</a>
+      <a class="big t1 n1" href="/guess/play?team=1">Team two</a>
+    </div>
+  </section>
+
+  <a class="big alt" href="/host">Referee (Midnight Showdown)</a>
+</main>
+<script>
+fetch('/api/info').then(function (r) { return r.json(); }).then(function (i) {
+  [0, 1].forEach(function (n) {
+    document.querySelectorAll('.n' + n).forEach(function (a) { a.textContent = i.teams[n]; });
+  });
+}).catch(function () {});
+</script>
+</body>
+</html>

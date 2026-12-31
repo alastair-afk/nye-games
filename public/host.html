@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Midnight Showdown · Referee</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#0a0e2c">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="host">
+<form id="gate">
+  <h2>Referee</h2>
+  <p>This page shows the hidden answers, so keep it away from both teams.</p>
+  <input id="pin" inputmode="numeric" maxlength="8" placeholder="PIN" autocomplete="off">
+  <button class="big go">Open</button>
+  <p id="gateErr" class="fb bad"></p>
+</form>
+
+<main id="panel" hidden>
+  <div class="hrow" id="hscores"></div>
+  <p id="hstatus"></p>
+  <div class="hrow">
+    <button class="big go" id="hNext"></button>
+    <button class="big alt" id="hUndo">Undo last</button>
+  </div>
+
+  <section id="hRound">
+    <h3 id="hq"></h3>
+    <p class="hint">Tap an answer to give it to the team whose turn it is (for a right answer the game marked wrong: press Undo last first).</p>
+    <div id="hAnswers"></div>
+    <div class="hrow">
+      <button id="hStrike">Wrong answer ✕</button>
+      <button id="hSkip">Swap question</button>
+    </div>
+    <div class="hrow">
+      <button id="hCtl0"></button>
+      <button id="hCtl1"></button>
+    </div>
+  </section>
+
+  <section id="hFinal" hidden>
+    <h3>Midnight Dash · fix a score</h3>
+    <div id="hFinalRows"></div>
+  </section>
+
+  <section>
+    <h3>Scores by hand</h3>
+    <div id="hAdjust"></div>
+    <div class="hrow">
+      <button id="hFinalStart">Start the final</button>
+      <button id="hNew">New game</button>
+    </div>
+  </section>
+</main>
+<div id="conn">Reconnecting…</div>
+<script src="/common.js"></script>
+<script src="/host.js"></script>
+</body>
+</html>

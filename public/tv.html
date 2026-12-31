@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Midnight Showdown · Big screen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="tv" data-phase="loading">
+<canvas id="sky"></canvas>
+
+<div id="stage">
+  <header id="top">
+    <div class="team t0" id="team0"><div class="tname"></div><div class="tscore">0</div></div>
+    <div class="mid">
+      <div id="roundlabel"></div>
+      <div id="potwrap"><span id="pot">0</span><small>in the pot</small></div>
+    </div>
+    <div class="team t1" id="team1"><div class="tname"></div><div class="tscore">0</div></div>
+  </header>
+
+  <section class="screen" id="s-lobby">
+    <div class="kicker">New Year's Eve</div>
+    <h1 class="logo">Midnight<br>Showdown</h1>
+    <p class="tagline">Two families. One board. The most popular answers win.</p>
+    <div class="joins">
+      <div class="join t0" id="join0">
+        <div class="jname"></div>
+        <img alt="Join code for team one">
+        <div class="jstate"></div>
+      </div>
+      <div class="jhow">
+        <b>Point a phone or iPad camera at your team's square, then press Start on it</b>
+        <span id="joinurl"></span>
+      </div>
+      <div class="join t1" id="join1">
+        <div class="jname"></div>
+        <img alt="Join code for team two">
+        <div class="jstate"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="s-intro">
+    <div class="kicker" id="introKicker"></div>
+    <h2 id="introTitle"></h2>
+    <div id="introBadge"></div>
+    <p id="introHint">Fingers on buzzers…</p>
+  </section>
+
+  <section class="screen" id="s-board">
+    <div id="question"></div>
+    <div id="board"></div>
+    <div id="under">
+      <div id="strikes"><i>✕</i><i>✕</i><i>✕</i></div>
+      <div id="status"></div>
+      <div class="timer" id="timer"><span></span></div>
+    </div>
+  </section>
+
+  <section class="screen" id="s-over">
+    <div class="kicker">Final scores</div>
+    <h2 id="overTitle"></h2>
+    <div id="overScores"></div>
+    <p id="overHint"></p>
+  </section>
+
+  <section class="screen" id="s-final">
+    <div class="fhead">
+      <div>
+        <div class="kicker">The final</div>
+        <h2>Midnight Dash</h2>
+      </div>
+      <div id="fsub"></div>
+    </div>
+    <div id="fbig"></div>
+    <div class="fbody">
+      <div id="frows"></div>
+      <div class="fside">
+        <div class="timer" id="ftimer"><span></span></div>
+        <div id="ftotal"><span>0</span><small>target 200</small></div>
+      </div>
+    </div>
+    <div id="fmsg"></div>
+  </section>
+</div>
+
+<div id="bubble"></div>
+<div id="flash"></div>
+<div id="soundchip">Click anywhere to switch the sound on</div>
+<div id="conn">Reconnecting…</div>
+
+<nav id="controls">
+  <button class="primary" id="btnNext"></button>
+  <button class="primary" id="btnFinal">Play the final</button>
+  <button id="btnNew">New game</button>
+  <span class="sep"></span>
+  <label>Rounds
+    <select id="setRounds"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select>
+  </label>
+  <label>Answer clock
+    <select id="setTimer"><option value="0">Off</option><option value="20">20s</option><option value="30">30s</option><option value="45">45s</option><option value="60">60s</option></select>
+  </label>
+  <label><input type="checkbox" id="setAuto"> Runs itself</label>
+  <button id="btnSkip">Swap question</button>
+  <button id="btnFull">Full screen</button>
+  <a class="other" href="/">All games</a>
+</nav>
+
+<script src="/common.js"></script>
+<script src="/sky.js"></script>
+<script src="/tv.js"></script>
+</body>
+</html>
